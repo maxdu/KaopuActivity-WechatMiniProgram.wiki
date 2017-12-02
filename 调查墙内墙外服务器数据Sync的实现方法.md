@@ -1,6 +1,7 @@
 使用VPN链接
 
 Fly VPN
+https://www.flyvpn.com/cn/
 
 无法从国内服务器登录
 Web Site: https://www.flyvpn.com/
