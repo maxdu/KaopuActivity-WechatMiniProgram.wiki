@@ -1,0 +1,10 @@
+使用VPN链接
+
+Fly VPN
+
+无法从国内服务器登录
+Web Site: https://www.flyvpn.com/
+Login Result: Failed
+Login Message: Service unavailable in your country
+
+但是可以从国外服务器登录，启用socks5代理，wget或curl国内服务器的资源到国外服务器目录。
